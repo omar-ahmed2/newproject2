@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body{
+    background-color: black;
+    background-image: linear-gradient(to right , black 30% , rgba(50, 4, 4, 0.792));
+}
+
+h1{
+    text-align: center;
+    position: relative;
+    top: 150px;
+    margin-left: 300px;
+    color: rgba(160, 0, 0, 0.603);
+    font-family: "Dancing Script", cursive;
+    transition: 1.5s;
+}
+
+.defination{
+    position: relative;
+    color: white;
+    width: fit-content;
+    margin-left: 500px;
+    bottom: 300px;
+    word-spacing: 3px;
+    line-height: 25px;
+    transition: 1.5s;
+    text-align: center;
+
+}
+
+img{
+    height: 480px;
+    margin-left: 170px;
+    transition: 1.5s;
+}
+
+.button{
+    position: relative;
+    margin-left: 850px;
+    bottom: 250px;
+    width: 100px;
+    height: 30px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 5px;
+    border: 1px solid transparent;
+    transition: 1.5s;
+}
+
+button:hover{
+    background-color: transparent;
+    border-color: rgba(69, 3, 3, 0.455);
+    color: rgb(175, 0, 0);
+    text-shadow: 0px 0px 20px red ;
+    transform: scale(1.2);
+    font-size: 20px;
+    width:120px;
+}
+
+img:hover{
+   transform: scale(1.2);
+   margin-top: 10px;
+   cursor: pointer;
+}
+
+h1:hover{
+    transform: scale(1.2);
+    text-shadow: 0px 0px 20px red;
+}
+.defination:hover{
+    text-shadow: 0px 0px 20px red;
+}
